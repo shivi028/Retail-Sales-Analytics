@@ -148,11 +148,11 @@ Features:
 
 ### Profitability Analysis
 
-![Profitability Analysis](Profitability_Analysis.png)
+![Profitability Analysis](screenshots/Profitability_Analysis.png)
 
 ### Customer & Trend Analysis
 
-![Customer and Trend Analysis](Customer_&_Trend_Analysis.png)
+![Customer and Trend Analysis](screenshots/Customer_&_Trend_Analysis.png)
 
 ---
 
